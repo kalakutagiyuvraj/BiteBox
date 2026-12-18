@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | BiteBox</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo"><img src="assets/logo.svg" alt="BiteBox logo">Bite<span>Box</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Menu.html" class="active">Menu</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-icon" title="Cart">🛒<span class="cart-count">3</span></a>
+        <a href="Login.html" class="btn btn-outline btn-sm">Login</a>
+        <a href="registration.html" class="btn btn-primary btn-sm">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Our Menu</h1>
+      <p>Explore delicious dishes from the best kitchens in town</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Menu</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container menu-layout">
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#pizza" class="active"><span>🍕 Pizza</span><span>4</span></a></li>
+          <li><a href="#burgers"><span>🍔 Burgers</span><span>3</span></a></li>
+          <li><a href="#biryani"><span>🍛 Biryani</span><span>3</span></a></li>
+          <li><a href="#chinese"><span>🍜 Chinese</span><span>3</span></a></li>
+          <li><a href="#desserts"><span>🍰 Desserts</span><span>3</span></a></li>
+          <li><a href="#beverages"><span>🥤 Beverages</span><span>3</span></a></li>
+        </ul>
+        <div class="filter-group">
+          <h4>Filters</h4>
+          <label><input type="checkbox"> Veg only</label>
+          <label><input type="checkbox"> Non-veg</label>
+          <label><input type="checkbox"> Rating 4.0+</label>
+          <label><input type="checkbox"> Under ₹200</label>
+        </div>
+      </aside>
+
+      <!-- Menu items -->
+      <div>
+        <!-- Pizza -->
+        <div class="menu-category" id="pizza">
+          <h2>🍕 Pizza</h2>
+          <div class="card-grid">
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/margherita.jpg" alt="Margherita Pizza" loading="lazy"><span class="badge">20% OFF</span><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Margherita Pizza</h3>
+                <p class="desc">Classic cheese & tomato with basil</p>
+                <div class="food-meta"><span class="rating">★ 4.6</span><span>⏱ 25 min</span></div>
+                <div class="food-footer"><span class="price">₹199 <del>₹249</del></span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/farmhouse.jpg" alt="Farmhouse Pizza" loading="lazy"><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Farmhouse Pizza</h3>
+                <p class="desc">Onion, capsicum, mushroom & tomato</p>
+                <div class="food-meta"><span class="rating">★ 4.5</span><span>⏱ 25 min</span></div>
+                <div class="food-footer"><span class="price">₹299</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/pepperoni.jpg" alt="Pepperoni Pizza" loading="lazy"><span class="badge">Bestseller</span><span class="nonveg-tag"></span></div>
+              <div class="food-info">
+                <h3>Pepperoni Pizza</h3>
+                <p class="desc">Loaded with pepperoni & mozzarella</p>
+                <div class="food-meta"><span class="rating">★ 4.7</span><span>⏱ 30 min</span></div>
+                <div class="food-footer"><span class="price">₹349</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/bbq-pizza.jpg" alt="BBQ Chicken Pizza" loading="lazy"><span class="nonveg-tag"></span></div>
+              <div class="food-info">
+                <h3>BBQ Chicken Pizza</h3>
+                <p class="desc">Smoky BBQ chicken with onions</p>
+                <div class="food-meta"><span class="rating">★ 4.4</span><span>⏱ 30 min</span></div>
+                <div class="food-footer"><span class="price">₹379</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Burgers -->
+        <div class="menu-category" id="burgers">
+          <h2>🍔 Burgers</h2>
+          <div class="card-grid">
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/aloo-burger.jpg" alt="Aloo Tikki Burger" loading="lazy"><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Aloo Tikki Burger</h3>
+                <p class="desc">Spiced potato patty with veggies</p>
+                <div class="food-meta"><span class="rating">★ 4.2</span><span>⏱ 15 min</span></div>
+                <div class="food-footer"><span class="price">₹89</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/chicken-burger.jpg" alt="Chicken Burger" loading="lazy"><span class="badge">New</span><span class="nonveg-tag"></span></div>
+              <div class="food-info">
+                <h3>Chicken Burger</h3>
+                <p class="desc">Crispy chicken patty with cheese</p>
+                <div class="food-meta"><span class="rating">★ 4.4</span><span>⏱ 20 min</span></div>
+                <div class="food-footer"><span class="price">₹149</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/paneer-burger.jpg" alt="Paneer Zinger" loading="lazy"><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Paneer Zinger</h3>
+                <p class="desc">Crunchy paneer with spicy sauce</p>
+                <div class="food-meta"><span class="rating">★ 4.3</span><span>⏱ 20 min</span></div>
+                <div class="food-footer"><span class="price">₹169</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Biryani -->
+        <div class="menu-category" id="biryani">
+          <h2>🍛 Biryani</h2>
+          <div class="card-grid">
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/chicken-biryani.jpg" alt="Hyderabadi Chicken Biryani" loading="lazy"><span class="badge">Bestseller</span><span class="nonveg-tag"></span></div>
+              <div class="food-info">
+                <h3>Hyderabadi Chicken Biryani</h3>
+                <p class="desc">Dum-cooked basmati with chicken</p>
+                <div class="food-meta"><span class="rating">★ 4.8</span><span>⏱ 35 min</span></div>
+                <div class="food-footer"><span class="price">₹279</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/veg-biryani.jpg" alt="Veg Dum Biryani" loading="lazy"><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Veg Dum Biryani</h3>
+                <p class="desc">Aromatic rice with fresh vegetables</p>
+                <div class="food-meta"><span class="rating">★ 4.3</span><span>⏱ 30 min</span></div>
+                <div class="food-footer"><span class="price">₹199</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/mutton-biryani.jpg" alt="Mutton Biryani" loading="lazy"><span class="nonveg-tag"></span></div>
+              <div class="food-info">
+                <h3>Mutton Biryani</h3>
+                <p class="desc">Tender mutton with rich spices</p>
+                <div class="food-meta"><span class="rating">★ 4.7</span><span>⏱ 40 min</span></div>
+                <div class="food-footer"><span class="price">₹349</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chinese -->
+        <div class="menu-category" id="chinese">
+          <h2>🍜 Chinese</h2>
+          <div class="card-grid">
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/hakka-noodles.jpg" alt="Veg Hakka Noodles" loading="lazy"><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Veg Hakka Noodles</h3>
+                <p class="desc">Stir-fried noodles with veggies</p>
+                <div class="food-meta"><span class="rating">★ 4.3</span><span>⏱ 20 min</span></div>
+                <div class="food-footer"><span class="price">₹149</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/momos.jpg" alt="Chicken Momos" loading="lazy"><span class="badge">15% OFF</span><span class="nonveg-tag"></span></div>
+              <div class="food-info">
+                <h3>Chicken Momos</h3>
+                <p class="desc">Steamed dumplings with red chutney</p>
+                <div class="food-meta"><span class="rating">★ 4.6</span><span>⏱ 20 min</span></div>
+                <div class="food-footer"><span class="price">₹119 <del>₹139</del></span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/fried-rice.jpg" alt="Veg Fried Rice" loading="lazy"><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Veg Fried Rice</h3>
+                <p class="desc">Wok-tossed rice with soy sauce</p>
+                <div class="food-meta"><span class="rating">★ 4.1</span><span>⏱ 20 min</span></div>
+                <div class="food-footer"><span class="price">₹139</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-category" id="desserts">
+          <h2>🍰 Desserts</h2>
+          <div class="card-grid">
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/lava-cake.jpg" alt="Choco Lava Cake" loading="lazy"><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Choco Lava Cake</h3>
+                <p class="desc">Warm cake with molten chocolate</p>
+                <div class="food-meta"><span class="rating">★ 4.7</span><span>⏱ 15 min</span></div>
+                <div class="food-footer"><span class="price">₹99</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/sundae.jpg" alt="Ice Cream Sundae" loading="lazy"><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Ice Cream Sundae</h3>
+                <p class="desc">Three scoops with nuts & syrup</p>
+                <div class="food-meta"><span class="rating">★ 4.5</span><span>⏱ 10 min</span></div>
+                <div class="food-footer"><span class="price">₹129</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/donuts.jpg" alt="Glazed Donuts (2 pcs)" loading="lazy"><span class="badge">New</span><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Glazed Donuts (2 pcs)</h3>
+                <p class="desc">Soft donuts with sugar glaze</p>
+                <div class="food-meta"><span class="rating">★ 4.2</span><span>⏱ 10 min</span></div>
+                <div class="food-footer"><span class="price">₹89</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beverages -->
+        <div class="menu-category" id="beverages">
+          <h2>🥤 Beverages</h2>
+          <div class="card-grid">
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/cold-drink.jpg" alt="Cold Drink (500ml)" loading="lazy"><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Cold Drink (500ml)</h3>
+                <p class="desc">Chilled soft drink of your choice</p>
+                <div class="food-meta"><span class="rating">★ 4.0</span><span>⏱ 5 min</span></div>
+                <div class="food-footer"><span class="price">₹49</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/mango-shake.jpg" alt="Mango Shake" loading="lazy"><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Mango Shake</h3>
+                <p class="desc">Thick shake with Alphonso mango</p>
+                <div class="food-meta"><span class="rating">★ 4.6</span><span>⏱ 10 min</span></div>
+                <div class="food-footer"><span class="price">₹119</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+            <div class="food-card">
+              <div class="food-img"><img src="assets/images/cold-coffee.jpg" alt="Cold Coffee" loading="lazy"><span class="veg-tag"></span></div>
+              <div class="food-info">
+                <h3>Cold Coffee</h3>
+                <p class="desc">Creamy iced coffee with ice cream</p>
+                <div class="food-meta"><span class="rating">★ 4.4</span><span>⏱ 10 min</span></div>
+                <div class="food-footer"><span class="price">₹109</span><a href="cart.html" class="btn btn-primary btn-sm">Add +</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo"><img src="assets/logo.svg" alt="BiteBox logo">Bite<span>Box</span></a>
+        <p>Delicious food from the best restaurants delivered hot & fresh to your doorstep.</p>
+        <div class="socials"><a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">▶️</a></div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Menu.html">Menu</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="About.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="Contact.html">Contact</a></li>
+          <li><a href="cart.html">My Cart</a></li>
+          <li><a href="orderprocessing.html">Track Order</a></li>
+          <li><a href="Login.html">Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Subscribe for the latest offers and deals.</p>
+        <form class="newsletter"><input type="email" placeholder="Your email"><button type="submit">Go</button></form>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 BiteBox | Group 4. All rights reserved.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

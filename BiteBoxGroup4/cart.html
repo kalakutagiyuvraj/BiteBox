@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cart | BiteBox</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo"><img src="assets/logo.svg" alt="BiteBox logo">Bite<span>Box</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Menu.html">Menu</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-icon" title="Cart">🛒<span class="cart-count">3</span></a>
+        <a href="Login.html" class="btn btn-outline btn-sm">Login</a>
+        <a href="registration.html" class="btn btn-primary btn-sm">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>My Cart 🛒</h1>
+      <p>Review your items before checkout</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Cart</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container cart-layout">
+
+      <!-- Cart items -->
+      <div class="cart-box">
+        <h3>Your Items (3)</h3>
+
+        <div class="cart-item">
+          <div class="cart-thumb"><img src="assets/images/margherita.jpg" alt="Margherita Pizza"></div>
+          <div>
+            <h4>Margherita Pizza</h4>
+            <small>Medium • Extra cheese</small><br>
+            <a href="#" class="remove-link">🗑 Remove</a>
+          </div>
+          <div class="qty"><button type="button">−</button><span>1</span><button type="button">+</button></div>
+          <div class="item-price">₹199</div>
+        </div>
+
+        <div class="cart-item">
+          <div class="cart-thumb"><img src="assets/images/chicken-biryani.jpg" alt="Hyderabadi Chicken Biryani"></div>
+          <div>
+            <h4>Hyderabadi Chicken Biryani</h4>
+            <small>Full plate</small><br>
+            <a href="#" class="remove-link">🗑 Remove</a>
+          </div>
+          <div class="qty"><button type="button">−</button><span>2</span><button type="button">+</button></div>
+          <div class="item-price">₹558</div>
+        </div>
+
+        <div class="cart-item">
+          <div class="cart-thumb"><img src="assets/images/lava-cake.jpg" alt="Choco Lava Cake"></div>
+          <div>
+            <h4>Choco Lava Cake</h4>
+            <small>Single</small><br>
+            <a href="#" class="remove-link">🗑 Remove</a>
+          </div>
+          <div class="qty"><button type="button">−</button><span>1</span><button type="button">+</button></div>
+          <div class="item-price">₹99</div>
+        </div>
+
+        <a href="Menu.html" class="btn btn-outline btn-sm mt-30">← Continue Shopping</a>
+      </div>
+
+      <!-- Summary -->
+      <div class="summary-box">
+        <h3>Order Summary</h3>
+        <div class="summary-row"><span>Item Total</span><span>₹856</span></div>
+        <div class="summary-row"><span>Delivery Fee</span><span>₹40</span></div>
+        <div class="summary-row"><span>Taxes & Charges</span><span>₹43</span></div>
+        <div class="summary-row discount"><span>Coupon (BITE50)</span><span>− ₹100</span></div>
+
+        <form class="coupon">
+          <input type="text" class="form-control" placeholder="Enter coupon code" value="BITE50">
+          <button type="submit" class="btn btn-outline btn-sm">Apply</button>
+        </form>
+
+        <div class="summary-row total"><span>To Pay</span><span>₹839</span></div>
+        <a href="orderprocessing.html" class="btn btn-primary btn-block mt-30">Proceed to Checkout →</a>
+        <p class="secure-note">🔒 100% safe & secure payments</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo"><img src="assets/logo.svg" alt="BiteBox logo">Bite<span>Box</span></a>
+        <p>Delicious food from the best restaurants delivered hot & fresh to your doorstep.</p>
+        <div class="socials"><a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">▶️</a></div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Menu.html">Menu</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="About.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="Contact.html">Contact</a></li>
+          <li><a href="cart.html">My Cart</a></li>
+          <li><a href="orderprocessing.html">Track Order</a></li>
+          <li><a href="Login.html">Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Subscribe for the latest offers and deals.</p>
+        <form class="newsletter"><input type="email" placeholder="Your email"><button type="submit">Go</button></form>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 BiteBox | Group 4. All rights reserved.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

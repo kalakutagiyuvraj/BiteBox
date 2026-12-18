@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | BiteBox</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo"><img src="assets/logo.svg" alt="BiteBox logo">Bite<span>Box</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Menu.html">Menu</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-icon" title="Cart">🛒<span class="cart-count">3</span></a>
+        <a href="registration.html" class="btn btn-primary btn-sm">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="auth-wrapper">
+    <div class="auth-card">
+      <div class="auth-side">
+        <img class="auth-bg" src="assets/images/auth-login.jpg" alt="">
+        <h2>Welcome Back!</h2>
+        <p>Log in to order your favourite food, track orders and grab exclusive deals.</p>
+      </div>
+
+      <div class="auth-form">
+        <h2>Login</h2>
+        <p>Enter your details to continue</p>
+        <form action="index.html">
+          <div class="form-group">
+            <label for="email">Email or Phone</label>
+            <input type="text" id="email" class="form-control" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" class="form-control" placeholder="••••••••" required>
+          </div>
+          <div class="form-extra">
+            <label><input type="checkbox"> Remember me</label>
+            <a href="#" class="link">Forgot password?</a>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Login</button>
+        </form>
+
+        <div class="divider">or continue with</div>
+        <div class="social-login">
+          <a href="#" class="social-btn">🌐 Google</a>
+          <a href="#" class="social-btn">📱 OTP Login</a>
+        </div>
+
+        <p class="auth-footer">Don't have an account? <a href="registration.html" class="link">Sign up</a></p>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

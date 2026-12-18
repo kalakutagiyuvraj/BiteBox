@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout & Order Tracking | BiteBox</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo"><img src="assets/logo.svg" alt="BiteBox logo">Bite<span>Box</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Menu.html">Menu</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-icon" title="Cart">🛒<span class="cart-count">3</span></a>
+        <a href="Login.html" class="btn btn-outline btn-sm">Login</a>
+        <a href="registration.html" class="btn btn-primary btn-sm">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Order Processing</h1>
+      <p>Confirm your details and track your delicious order</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> / <a href="cart.html">Cart</a> / Order Processing</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- Progress bar -->
+      <div class="progress-steps">
+        <div class="p-step done"><div class="circle">🛒</div><p>Cart</p><small>3 items</small></div>
+        <div class="p-step done"><div class="circle">📍</div><p>Address</p><small>Confirmed</small></div>
+        <div class="p-step current"><div class="circle">💳</div><p>Payment</p><small>In progress</small></div>
+        <div class="p-step"><div class="circle">✅</div><p>Confirmed</p><small>Pending</small></div>
+      </div>
+
+      <div class="checkout-layout">
+        <!-- Left: checkout form -->
+        <form action="#tracking">
+          <div class="checkout-block">
+            <h3><span class="num">1</span> Delivery Address</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cname">Full Name</label>
+                <input type="text" id="cname" class="form-control" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="cphone">Phone</label>
+                <input type="tel" id="cphone" class="form-control" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="caddress">Address</label>
+              <textarea id="caddress" class="form-control" placeholder="House no, building, street, area" required></textarea>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ccity">City</label>
+                <input type="text" id="ccity" class="form-control" placeholder="City">
+              </div>
+              <div class="form-group">
+                <label for="cpin">Pincode</label>
+                <input type="text" id="cpin" class="form-control" placeholder="6-digit pincode" pattern="[0-9]{6}">
+              </div>
+            </div>
+          </div>
+
+          <div class="checkout-block">
+            <h3><span class="num">2</span> Delivery Time</h3>
+            <label class="radio-option"><input type="radio" name="time" checked><span class="ic">⚡</span><span><strong>Deliver Now</strong><small>Estimated 30–35 minutes</small></span></label>
+            <label class="radio-option"><input type="radio" name="time"><span class="ic">🕐</span><span><strong>Schedule for Later</strong><small>Pick a convenient time slot</small></span></label>
+          </div>
+
+          <div class="checkout-block">
+            <h3><span class="num">3</span> Payment Method</h3>
+            <label class="radio-option"><input type="radio" name="pay" checked><span class="ic">📲</span><span><strong>UPI</strong><small>GPay, PhonePe, Paytm</small></span></label>
+            <label class="radio-option"><input type="radio" name="pay"><span class="ic">💳</span><span><strong>Credit / Debit Card</strong><small>Visa, Mastercard, RuPay</small></span></label>
+            <label class="radio-option"><input type="radio" name="pay"><span class="ic">👛</span><span><strong>Wallets</strong><small>Amazon Pay, Mobikwik</small></span></label>
+            <label class="radio-option"><input type="radio" name="pay"><span class="ic">💵</span><span><strong>Cash on Delivery</strong><small>Pay when your order arrives</small></span></label>
+            <button type="submit" class="btn btn-primary btn-block mt-30">Place Order • ₹839</button>
+          </div>
+        </form>
+
+        <!-- Right: summary + tracking -->
+        <div>
+          <div class="summary-box mb-20">
+            <h3>Order Summary</h3>
+            <div class="summary-row"><span>1 × Margherita Pizza</span><span>₹199</span></div>
+            <div class="summary-row"><span>2 × Chicken Biryani</span><span>₹558</span></div>
+            <div class="summary-row"><span>1 × Choco Lava Cake</span><span>₹99</span></div>
+            <div class="summary-row"><span>Delivery + Taxes</span><span>₹83</span></div>
+            <div class="summary-row discount"><span>Coupon BITE50</span><span>− ₹100</span></div>
+            <div class="summary-row total"><span>Total</span><span>₹839</span></div>
+          </div>
+
+          <div class="tracking-card" id="tracking">
+            <img class="rider-photo" src="assets/images/delivery.jpg" alt="Delivery partner on the way">
+            <h3>Your order is on the way!</h3>
+            <span class="order-id">Order #BB20261202</span>
+            <p>Estimated arrival</p>
+            <div class="eta">25 mins</div>
+
+            <ul class="timeline">
+              <li class="done"><strong>Order Placed</strong><small>7:30 PM</small></li>
+              <li class="done"><strong>Restaurant Accepted</strong><small>7:32 PM</small></li>
+              <li class="done"><strong>Food Being Prepared</strong><small>7:35 PM</small></li>
+              <li class="current"><strong>Out for Delivery</strong><small>Rider: Ravi • 📞 +91 90000 00000</small></li>
+              <li><strong>Delivered</strong><small>Expected 8:05 PM</small></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo"><img src="assets/logo.svg" alt="BiteBox logo">Bite<span>Box</span></a>
+        <p>Delicious food from the best restaurants delivered hot & fresh to your doorstep.</p>
+        <div class="socials"><a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">▶️</a></div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Menu.html">Menu</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="About.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="Contact.html">Contact</a></li>
+          <li><a href="cart.html">My Cart</a></li>
+          <li><a href="orderprocessing.html">Track Order</a></li>
+          <li><a href="Login.html">Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Subscribe for the latest offers and deals.</p>
+        <form class="newsletter"><input type="email" placeholder="Your email"><button type="submit">Go</button></form>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 BiteBox | Group 4. All rights reserved.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
